@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التجارة الإلكترونية - ياسمين تامر</title>
+    <!-- ربط ملف التنسيق CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>التجارة الإلكترونية ومستقبل التسوق الرقمي</h1>
+            <p class="student-info">إعداد الطالبة: ياسمين تامر السيد عبد العزيز | سكشن: 178 | مجموعة: هـ</p>
+        </header>
+
+        <section class="content">
+            <h2>ما هي التجارة الإلكترونية؟</h2>
+            <p>
+                التجارة الإلكترونية هي عملية بيع وشراء المنتجات والخدمات عبر شبكة الإنترنت. 
+                أصبحت اليوم جزءاً أساسياً من حياتنا اليومية لأنها توفر الوقت والجهد وتتيح للمستخدمين الوصول إلى الأسواق العالمية بسهولة تامة.
+            </p>
+
+            <h2>أهم مميزات التجارة الإلكترونية</h2>
+            <ul>
+                <li>سهولة التسوق في أي وقت ومن أي مكان.</li>
+                <li>توفير خيارات متعددة ومقارنة الأسعار بسرعة.</li>
+                <li>توصيل المنتجات مباشرة إلى باب المنزل.</li>
+            </ul>
+
+            <div class="image-box">
+                <img src="ecommerce.jpg" alt="صورة توضيحية للتجارة الإلكترونية">
+            </div>
+        </section>
+
+        <!-- قسم التفاعل باستخدام JavaScript -->
+        <section class="interactive-section">
+            <h2>التفاعل مع الصفحة</h2>
+            <p>اضغطي على الأزرار بالأسفل لتجربة التفاعل:</p>
+            
+            <button onclick="showWelcome()">اضغط للترحيب</button>
+            <button class="secondary-btn" onclick="changeTheme()">تغيير لون الخلفية</button>
+            
+            <!-- المكان اللي هتظهر فيه رسالة الترحيب -->
+            <p id="welcome-message"></p>
+        </section>
+    </div>
+
+    <!-- كود JavaScript البسيط والمفهوم -->
+    <script>
+        function showWelcome() {
+            var messageBox = document.getElementById("welcome-message");
+            messageBox.innerText = "أهلاً بكِ في صفحتي البحثية عن التجارة الإلكترونية! شكراً لزيارتك.";
+        }
+
+        function changeTheme() {
+            if (document.body.style.backgroundColor === "rgb(230, 240, 255)") {
+                document.body.style.backgroundColor = "#f4f6f9";
+            } else {
+                document.body.style.backgroundColor = "#e6f0ff";
+            }
+        }
+    </script>
+
+</body>
+</html>
