@@ -1,0 +1,108 @@
+/* تنسيق الصفحة بالكامل */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.8;
+    margin: 0;
+    padding: 20px;
+}
+
+/* الصندوق الرئيسي في منتصف الصفحة */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* تنسيق العنوان الرئيسي وبيانات الطالبة */
+header {
+    text-align: center;
+    border-bottom: 2px solid #0077cc;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #005fa3;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.student-info {
+    color: #666666;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* تنسيق العناوين الفرعية والنصوص */
+h2 {
+    color: #0077cc;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+ul {
+    font-size: 17px;
+    padding-right: 25px;
+}
+
+/* تنسيق الصورة */
+.image-box {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.image-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* تنسيق قسم الأزرار والتفاعل */
+.interactive-section {
+    background-color: #f0f7ff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+button {
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+.secondary-btn {
+    background-color: #28a745;
+}
+
+.secondary-btn:hover {
+    background-color: #218838;
+}
+
+#welcome-message {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #005fa3;
+}
